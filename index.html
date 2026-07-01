@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz Master Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>🧠 Quiz Master Pro</h1>
+
+<div id="start">
+<input id="name" placeholder="Enter your name">
+
+<select id="category">
+<option>Web Development</option>
+<option>Programming</option>
+</select>
+
+<button onclick="startQuiz()">Start Quiz 🚀</button>
+</div>
+
+
+<div id="quiz" class="hide">
+
+<div class="top">
+<span id="player"></span>
+<span id="timer">⏱ 15</span>
+</div>
+
+<div class="progress">
+<div id="bar"></div>
+</div>
+
+
+<h2 id="question"></h2>
+
+<div id="options"></div>
+
+<button onclick="nextQuestion()" id="next">
+Next ➜
+</button>
+
+</div>
+
+
+<div id="result" class="hide"></div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
